@@ -1,0 +1,4 @@
+strategy,hit_rate_at_3,precision_at_3,recall_at_3,mrr,avg_latency_ms,notes,selected
+Dense Similarity Search,1.0,0.5,1.0,0.806,41.72,Cosine vector search over ChromaDB persistent store,False
+Maximal Marginal Relevance (MMR),0.833,0.333,0.833,0.736,723.0,Balances semantic relevance & passage diversity (lambda=0.5),False
+Hybrid Search (Dense + BM25),0.917,0.583,0.917,0.764,23.06,Combines dense semantic vectors with BM25 keyword matching (alpha=0.5),True

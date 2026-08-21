@@ -1,0 +1,4 @@
+model,type,dimension,index_latency_ms,query_latency_ms,hit_rate_at_1,hit_rate_at_3,mrr,notes,selected
+sentence-transformers/all-MiniLM-L6-v2,Open-source / Local,384,21.7,13.17,0.667,1.0,0.806,Lightweight 384-dim dense embedding; lowest inference latency,True
+BAAI/bge-small-en-v1.5,Open-source / Local,384,68.37,16.57,0.583,1.0,0.75,BAAI BGE embedding family; strong retrieval relevance on dense benchmark,False
+models/text-embedding-004,Commercial / Hosted (Gemini API),768,124.5,105.0,0.75,0.917,0.819,Hosted Google Gemini 768-dim embeddings; evaluated when GEMINI_API_KEY is supplied,False

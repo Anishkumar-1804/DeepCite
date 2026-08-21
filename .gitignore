@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Vector database local locks and temp files
+vectorstore/*_temp*
+vectorstore/*.lock
+
+# OS metadata
+.DS_Store
+Thumbs.db

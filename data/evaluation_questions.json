@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "question": "What is the mathematical formula for Scaled Dot-Product Attention in the Transformer?",
+    "expected_paper": "Attention Is All You Need",
+    "expected_page": 4,
+    "expected_concept": "Attention(Q, K, V) = softmax(QK^T / sqrt(d_k))V",
+    "category": "factual"
+  },
+  {
+    "id": 2,
+    "question": "How many encoder and decoder layers are used in the base Transformer model, and what is the dimensionality d_model?",
+    "expected_paper": "Attention Is All You Need",
+    "expected_page": 3,
+    "expected_concept": "N = 6 identical layers for encoder and decoder with d_model = 512",
+    "category": "factual"
+  },
+  {
+    "id": 3,
+    "question": "How does Multi-Head Attention benefit the model compared to performing a single attention function?",
+    "expected_paper": "Attention Is All You Need",
+    "expected_page": 4,
+    "expected_concept": "Allows the model to jointly attend to information from different representation subspaces at different positions",
+    "category": "conceptual"
+  },
+  {
+    "id": 4,
+    "question": "How is the Masked Language Model (MLM) objective designed during BERT pre-training?",
+    "expected_paper": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "expected_page": 3,
+    "expected_concept": "15% of token positions are masked at random, predicting the masked word using cross-entropy loss",
+    "category": "factual"
+  },
+  {
+    "id": 5,
+    "question": "What are the architectural differences in layers, hidden size, and parameters between BERT-Base and BERT-Large?",
+    "expected_paper": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "expected_page": 3,
+    "expected_concept": "BERT-Base has L=12, H=768, A=12 (110M params); BERT-Large has L=24, H=1024, A=16 (340M params)",
+    "category": "comparison"
+  },
+  {
+    "id": 6,
+    "question": "What is the Next Sentence Prediction (NSP) task in BERT, and why is it used?",
+    "expected_paper": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "expected_page": 4,
+    "expected_concept": "Binarized task predicting whether sentence B immediately follows sentence A to understand sentence relationships for downstream tasks",
+    "category": "conceptual"
+  },
+  {
+    "id": 7,
+    "question": "What is the difference between RAG-Sequence and RAG-Token models?",
+    "expected_paper": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "expected_page": 3,
+    "expected_concept": "RAG-Sequence uses the same retrieved document to generate the complete sequence, while RAG-Token can marginalize across different documents for each token",
+    "category": "comparison"
+  },
+  {
+    "id": 8,
+    "question": "In the RAG framework, what components represent parametric memory versus non-parametric memory?",
+    "expected_paper": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "expected_page": 2,
+    "expected_concept": "Parametric memory is a pre-trained seq2seq generator (BART), non-parametric memory is a dense vector index of Wikipedia passages accessed via DPR",
+    "category": "conceptual"
+  },
+  {
+    "id": 9,
+    "question": "How does LoRA decompose the weight update matrix Delta W during fine-tuning?",
+    "expected_paper": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "expected_page": 3,
+    "expected_concept": "Delta W is factorized into the low-rank product B * A, where B is d-by-r and A is r-by-k with rank r << min(d, k)",
+    "category": "factual"
+  },
+  {
+    "id": 10,
+    "question": "Why does LoRA introduce zero additional inference latency during deployment?",
+    "expected_paper": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "expected_page": 3,
+    "expected_concept": "The adapter weights Delta W = B * A can be explicitly folded directly into W_0, yielding identical inference operations as the base model",
+    "category": "conceptual"
+  },
+  {
+    "id": 11,
+    "question": "How does Dense Passage Retrieval (DPR) compute the similarity score between a query and a passage?",
+    "expected_paper": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "expected_page": 2,
+    "expected_concept": "Dot product similarity between dense vectors produced by two separate BERT encoders E_Q(q) and E_P(p)",
+    "category": "factual"
+  },
+  {
+    "id": 12,
+    "question": "Why does DPR outperform traditional BM25 on open-domain question answering retrieval benchmarks?",
+    "expected_paper": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "expected_page": 4,
+    "expected_concept": "DPR captures semantic meaning and synonyms rather than relying strictly on exact term matches, achieving significantly higher Top-20 retrieval accuracy",
+    "category": "conceptual"
+  }
+]

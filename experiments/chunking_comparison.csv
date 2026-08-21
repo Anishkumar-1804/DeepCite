@@ -1,0 +1,5 @@
+configuration,strategy,chunk_size,chunk_overlap,total_chunks,avg_char_length,std_char_length,avg_word_length,min_chars,max_chars
+Recursive_500_100,Recursive,500,100,801,472.8,76.6,73.6,92,500
+Recursive_1000_200,Recursive,1000,200,408,914.8,183.9,142.2,204,1000
+Fixed_500_100,Fixed-Size,500,100,800,477.6,75.9,74.5,103,500
+Fixed_1000_200,Fixed-Size,1000,200,408,918.6,184.9,143.0,205,1000
