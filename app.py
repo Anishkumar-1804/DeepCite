@@ -30,12 +30,8 @@ st.markdown("""
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-    /* Hide Streamlit default chrome */
-    #MainMenu {visibility: hidden !important;}
-    header {visibility: hidden !important;}
+    /* Streamlit footer hide */
     footer {visibility: hidden !important;}
-    .stDeployButton {display: none !important;}
-    div[data-testid="stToolbar"] {display: none !important;}
     
     /* Force Crisp Light Background Across All Themes */
     .stApp {
