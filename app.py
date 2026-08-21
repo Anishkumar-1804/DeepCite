@@ -7,9 +7,12 @@ import numpy as np
 import streamlit as st
 from dotenv import load_dotenv
 
-# Load Environment Configuration
+# Load Environment Configuration (Supports both local .env and Streamlit Cloud secrets)
 load_dotenv(override=True)
-groq_env = os.getenv("GROQ_API_KEY", "").strip()
+groq_env = os.getenv("GROQ_API_KEY", "")
+if not groq_env and hasattr(st, "secrets") and "GROQ_API_KEY" in st.secrets:
+    groq_env = st.secrets["GROQ_API_KEY"]
+groq_env = str(groq_env).strip()
 effective_key = groq_env if (groq_env and not groq_env.startswith("your_") and not groq_env.startswith("gsk_your_")) else ""
 
 # Page Configuration - 2-Column Wide Layout to eliminate scrolling
